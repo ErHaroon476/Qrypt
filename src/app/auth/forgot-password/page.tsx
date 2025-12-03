@@ -29,7 +29,8 @@ export default function ForgotPasswordPage() {
     try {
       // Step 1: Check if email exists in Firebase
       const { exists } = await checkEmailExists(email);
-      if (!exists) {
+      if (!exists) {   
+        //hello
         setError("No account found with this email address");
         setLoading(false);
         return;
